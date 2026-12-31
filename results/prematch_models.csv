@@ -1,0 +1,10 @@
+model,log_loss_jan_jun_2026,log_loss_jul_oct_2026,auc_jan_jun_2026,auc_jul_oct_2026
+"Elo, qualifying results missing",0.5904,0.5853,0.7477,0.7553
+Elo,0.5674,0.5728,0.7737,0.7687
+"State-space, results only",0.5471,0.5608,0.7938,0.7805
+State-space + game scores,0.5407,0.5537,0.7987,0.7862
+State-space + serve points,0.5394,0.5518,0.7995,0.7874
+"Boosted, qualifying results missing",0.5341,0.5473,0.8054,0.7930
+Boosted,0.5283,0.5440,0.8096,0.7957
+Boosted + stacked rating,0.5271,0.5431,0.8106,0.7964
+Final combination,0.5260,0.5414,0.8116,0.7977

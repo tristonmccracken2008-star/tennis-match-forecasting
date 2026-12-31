@@ -1,0 +1,8 @@
+sample,role,matches,coefficient,lo,hi
+ITF men,development,758,0.098,0.047,0.159
+ITF women,development,760,0.097,0.042,0.148
+Challenger / WTA 125,development,388,0.003,-0.053,0.066
+ITF pooled (primary),holdout,1703,0.059,0.025,0.095
+ITF men (secondary),holdout,763,0.076,0.022,0.132
+ITF women (secondary),holdout,940,0.046,0.001,0.093
+Challenger / WTA 125 (descriptive),holdout,199,0.108,0.023,0.205

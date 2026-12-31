@@ -1,0 +1,6 @@
+setting,benchmark,period,matches,difference,lo,hi
+pre-match,"Bookmaker close, all",Jan-Jun 2026,20718,0.0061,0.0042,0.0079
+pre-match,"Bookmaker close, all",Jul-15 Oct 2026,16636,0.0040,0.0021,0.0059
+pre-match,"Kalshi, all",Jan-Jun 2026,9895,0.0054,0.0024,0.0081
+pre-match,"Kalshi, all",Jul-15 Oct 2026,6742,0.0035,0.0006,0.0064
+in-play,"Kalshi, all",Sep-15 Oct 2026,987,0.0029,-0.0033,0.0092

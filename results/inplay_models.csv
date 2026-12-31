@@ -1,0 +1,11 @@
+forecast,period,matches,final_loss,gain_vs_static,gain_vs_earlier_published,gain_vs_earlier_corrected
+Match winner,Jan-Jun 2026,17213,0.4577,0.0028,0.0007,0.0007
+Match winner,Jul-15 Oct 2026,14677,0.4604,0.0039,0.0015,0.0015
+Set winner,Jan-Jun 2026,17110,0.4850,0.0062,0.0009,0.0009
+Set winner,Jul-15 Oct 2026,14584,0.4812,0.0075,0.0016,0.0016
+Total games,Jan-Jun 2026,26715,2.9632,0.0987,0.0086,0.0076
+Total games,Jul-15 Oct 2026,18354,2.9560,0.0978,0.0101,0.0094
+Game margin,Jan-Jun 2026,26715,2.7893,0.0957,0.0121,0.0110
+Game margin,Jul-15 Oct 2026,18354,2.7788,0.0957,0.0134,0.0125
+Over 21.5 games,Jan-Jun 2026,26715,0.6473,0.0448,0.0033,0.0029
+Over 21.5 games,Jul-15 Oct 2026,18354,0.6477,0.0438,0.0038,0.0037
