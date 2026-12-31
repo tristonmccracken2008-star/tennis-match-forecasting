@@ -77,3 +77,11 @@ The code contains cleaned versions of the core models, not the full research pip
 I set the research objectives, directed the investigation, chose the research priorities and interpreted the results. Claude Code assisted with the analysis code, statistical analysis, figures, literature research and drafting, and prepared this repository. ChatGPT assisted with writing and formatting the paper. I take responsibility for the research decisions and conclusions.
 
 This repository is for research and education. It is not financial or betting advice.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The same terms apply to the aggregate results and figures in `results/` and `figures/`.
+
+The paper in `paper/` is **not** covered by that license; all rights to it are reserved by the author.
+
+The source data are not included. They remain subject to each provider's terms (see [docs/DATA.md](docs/DATA.md)).
